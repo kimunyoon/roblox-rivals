@@ -1,0 +1,9 @@
+# Roblox Studio temporary / lock files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
